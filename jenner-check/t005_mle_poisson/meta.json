@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_mle_poisson",
+  "source_file": "mle2.sas",
+  "source_blob_sha": "ee46f165c91a334856065325c2721d47d0312639",
+  "source_commit": "2541a11cb26ec639540445c358743d6b9e465a45",
+  "notes": "Poisson MLE by hand in PROC IML: NLPQN optimization of a custom log-likelihood, NLPFDD for the Hessian/gradient, sandwich covariance, standard errors, t-stats. Original script reads mle.csv via INFILE with a hardcoded path; replaced with inline DATALINES (20 synthetic rows matching totchr/docvis/supp). Also adapted around two live Jenner PROC IML bugs found while testing (both reported upstream as regression tests, not mentioned in the PR): (1) 'USE ds VAR {..}' is documented SAS/IML syntax but Jenner's parser only accepts VAR on READ, not on USE -- rewrote as 'USE ds;' + 'READ ALL VAR {..} INTO ..;'; (2) CALL NLPQN does not preserve the row-vector orientation of the starting value on return (docs imply orientation should be preserved) -- dropped the now-unneeded transpose on parm in the stderr/tstat/coeff lines. Also '_LAST_' is not resolved inside PROC IML's USE statement (runtime 'dataset not found') -- used the named dataset 'a' instead. All three are filed as regression tests; only the NLPQN orientation one is confirmed via live sas-expert review as of this run, the others also independently confirmed."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T06:30:00Z",
+  "_captured_run_id": "r_1f56dfd4251c4bb5bb96c8f5709efffd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote a (20 rows, 5 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC SURVEYSELECT data=a"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

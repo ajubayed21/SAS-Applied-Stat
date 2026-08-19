@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_bootstrap_movies",
+  "source_file": "bootstrap.sas",
+  "source_blob_sha": "49a149ebc4341793f5ff60c4bc2c4195e431718a",
+  "source_commit": "2541a11cb26ec639540445c358743d6b9e465a45",
+  "notes": "Bootstrap standard errors via PROC SURVEYSELECT (URS resampling, 1000 reps) for a mean, a median, and a regression coefficient, on box-office data. This is the first (movies.csv) block of the repo's bootstrap.sas -- the file's second block (fathers.csv block bootstrap by panel id) was dropped to respect the personal-repo bundle cap and avoid duplicating panel-data coverage already in t004. Original script reads movies.csv via INFILE with a hardcoded path; replaced with inline DATALINES (20 synthetic rows matching budget/usbox/rrating). Script logic and PROC options unchanged."
+}

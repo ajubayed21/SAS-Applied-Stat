@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_panel_fixed_effects",
+  "source_file": "fixed_effects.sas",
+  "source_blob_sha": "2b88900c7509a83447e62db131a5ee190749f5e1",
+  "source_commit": "2541a11cb26ec639540445c358743d6b9e465a45",
+  "notes": "Panel-data walkthrough: pooled OLS vs PROC PANEL fixed-effects (FIXONE) vs random-effects (RANONE), within-transformation by hand, and a lagged-dependent-variable regression. Original script reads fathers.csv via INFILE with a hardcoded C:\\temp path; replaced with an inline DATALINES block of 18 synthetic panel rows (6 ids x 3 years) matching the exact column schema (id year steal female age black hisp msa work student dadgone). Also corrected 'plots=none' -> dropped on PROC PANEL (Jenner does not implement any PLOTS= support for PROC PANEL, unsupported-feature warning only; option removed since it contributes nothing) and fixed the source's own 'plot=none' (invalid, should be 'plots=none') on the one PROC REG call that had it. All model logic, variables and PROC PANEL FIXONE/RANONE options are unchanged."
+}
