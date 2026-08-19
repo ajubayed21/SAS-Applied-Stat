@@ -1,0 +1,68 @@
+                                                  The MEANS Procedure
+
+ Variable        N            Mean        Std Dev         Minimum          Maximum
+ ---------------------------------------------------------------------------------
+ dshock         50      -0.7587831      1.7719012      -4.2707367        2.9768518
+ sshock         50      -0.3571270      1.6284613      -4.6491078        3.1624383
+ ashock         50     999.2412169      1.7719012     995.7292633     1002.9768518
+ cshock         50       4.6428730      1.6284613       0.3508922        8.1624383
+ q              50     110.5109271      0.3219512     109.9360240      111.3132567
+ p              50     778.2193627      1.2570241     775.3953707      780.6539278
+ ---------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: p                                                  
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        38.72949     38.72949     48.04    <.0001
+Error                  48        38.69589      0.80616                    
+Corrected Total        49        77.42538                                 
+
+Root MSE           0.89787    R-Square            0.5002
+Dependent Mean     778.21936    Adj R-Sq            0.4898
+Coeff Var          0.11537
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  473.05203        44.02818     10.74    <.0001
+q                 1    2.76142         0.39840      6.93    <.0001
+
+
+                       The SYSLIN Procedure
+
+                  2SLS Estimation
+
+  Instruments: sshock
+
+  Model P Dependent Variable: p
+
+                      Analysis of Variance
+
+                                    Sum of            Mean
+  Source                DF         Squares          Square    F Value    Pr > F
+  -----------------  -----  --------------  --------------  ---------  --------
+  Model                  1          4.7191          4.7191       4.11    0.0482
+  Error                 48         55.1061          1.1480
+  Corrected Total       49         77.4254
+
+  Number of Observations                       50
+  SSE                                     55.1061
+  MSE                                    1.148043
+  Root MSE                               1.071468
+  Dependent Mean                       778.219363
+  Coeff Var                              0.137682
+  R-Square                                 0.2883
+  Adj R-Sq                                 0.2734
+
+                      Parameter Estimates
+
+                                   Standard
+  Variable     DF     Estimate        Error    t Value    Pr > |t|
+  ----------  ---  ------------  ----------  ---------  ----------
+  Intercept      1    671.695236    0.000000       0.00      1.0000
+  q              1      0.963924    0.001371     703.06      0.0000
+

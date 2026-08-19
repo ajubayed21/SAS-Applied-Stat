@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ttest_health",
+  "source_file": "conf_int.sas",
+  "source_blob_sha": "8049e658ac58f57ca077d7e74d6d032bff94a222",
+  "source_commit": "2541a11cb26ec639540445c358743d6b9e465a45",
+  "notes": "Confidence intervals and one/two-sample t-tests (PROC MEANS CLM, PROC TTEST one-sample/two-sample/paired) on the same health-insurance survey schema as t002. Same DATALINES substitution for the libname-mapped health_insurance.sas7bdat; script logic and PROC options unchanged."
+}

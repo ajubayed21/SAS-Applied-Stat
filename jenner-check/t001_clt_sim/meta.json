@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_clt_sim",
+  "source_file": "clt.sas",
+  "source_blob_sha": "82248d70dc72e0b587d77c916a759edb08046e64",
+  "source_commit": "2541a11cb26ec639540445c358743d6b9e465a45",
+  "notes": "Central Limit Theorem demo: simulates 100 samples of 5 draws from Exponential(1), computes per-sample means via PROC MEANS BY, prints, and plots the kernel density of the sample means. Fully self-contained (no external data); shipped verbatim."
+}

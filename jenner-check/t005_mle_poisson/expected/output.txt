@@ -1,0 +1,36 @@
+
+  Obs  totchr  docvis  supp
+-----  ------  ------  ----
+    1       3       4     1
+    2       2       6     0
+    3       2       2     1
+    4       3      11     1
+    5       1       3     1
+    6       1       2     0
+    7       0       0     0
+    8       2       5     1
+    9       2       4     1
+   10       2       5     0
+   11       2       2     1
+   12       2       3     1
+   13       1       3     1
+   14       3       1     0
+   15       0       1     1
+
+... 5 more observations (showing 15 of 20)
+
+
+POISSON MODEL
+
+ 
+              col1
+# OBSERVATIONS        20
+# PARAMETERS         3
+LOG LIKELIHOOD -105.4186
+
+ 
+        ESTIMATE STD ERR  T-STAT
+Intercept       0   1E-15       0
+  totchr       0   1E-15       0
+    supp       0   1E-15       0
+

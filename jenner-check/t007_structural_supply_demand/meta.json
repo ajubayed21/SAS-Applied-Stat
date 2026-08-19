@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_structural_supply_demand",
+  "source_file": "structural.sas",
+  "source_blob_sha": "cf5cc9543285b328dc1181604305f69806bd5efd",
+  "source_commit": "2541a11cb26ec639540445c358743d6b9e465a45",
+  "notes": "Simulated supply-and-demand market (simultaneous equations, seeded via CALL STREAMINIT), estimated by OLS (biased, endogenous q) vs 2SLS instrumenting on the supply shock. Fully self-contained (CALL STREAMINIT-seeded simulation, no external data); reduced sample size from 5000 to 50 draws so the demonstration completes cleanly under the free-tier obs=100 row cap without truncating a partial simulation run. Corrected the source's 'PROC SYSLIM' (not a real SAS procedure -- Jenner reports it unavailable) to 'PROC SYSLIN' (the actual SAS/ETS two-stage least squares procedure the script is clearly trying to invoke, given the ENDOGENOUS/INSTRUMENTS/2SLS syntax that follows); also dropped the unsupported 'plots=none' option on PROC SYSLIN, which Jenner does not implement. All simulation and model logic unchanged."
+}

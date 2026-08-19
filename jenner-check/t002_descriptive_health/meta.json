@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_descriptive_health",
+  "source_file": "descriptive.sas",
+  "source_blob_sha": "18f9ce78f27379612ec97b7426f34b8878b924f0",
+  "source_commit": "2541a11cb26ec639540445c358743d6b9e465a45",
+  "notes": "Descriptive statistics on health-insurance survey data (PROC FREQ, PROC SGPLOT histogram/scatter, PROC MEANS by insured/female). Original script reads a libname-mapped health_insurance.sas7bdat (MEPS-style extract: famsize/age/educ/health/income/female/nonwhite/insured/employed); replaced the LIBNAME + SET with an inline DATALINES block of 20 synthetic rows matching the exact column schema (confirmed via sas7bdat header column names), since no real survey microdata was shipped in the PR. Script logic and PROC options unchanged."
+}
